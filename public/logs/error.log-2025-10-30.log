@@ -1,0 +1,32 @@
+{
+  message: '[10/30/2025, 1:13:30 PM]  {"type":"searchByFundName error :- ","error":{}}',
+  level: 'error'
+}
+{
+  message: '[10/30/2025, 1:19:48 PM]  {"type":"searchByFundName error :- ","error":{}}',
+  level: 'error'
+}
+{
+  message: '[10/30/2025, 1:28:32 PM]  {"type":"searchByFundName error :- ","error":{}}',
+  level: 'error'
+}
+{
+  message: '[10/30/2025, 2:48:53 PM]  {"type":"searchByISIN error :- ","error":{}}',
+  level: 'error'
+}
+{
+  message: '[10/30/2025, 2:48:57 PM]  {"type":"searchByAmcId error :- ","error":{"name":"SequelizeConnectionError","parent":{"errno":-51,"code":"ENETUNREACH","syscall":"connect","address":"164.52.222.112","port":5432},"original":{"errno":-51,"code":"ENETUNREACH","syscall":"connect","address":"164.52.222.112","port":5432}}}',
+  level: 'error'
+}
+{
+  message: '[10/30/2025, 5:04:46 PM]  {"type":"searchByFundName error :- ","error":{}}',
+  level: 'error'
+}
+{
+  message: '[10/30/2025, 5:21:22 PM]  {"type":"searchByFundName error :- ","error":{}}',
+  level: 'error'
+}
+{
+  message: '[10/30/2025, 5:34:42 PM]  {"type":"searchByFundName error :- ","error":{}}',
+  level: 'error'
+}

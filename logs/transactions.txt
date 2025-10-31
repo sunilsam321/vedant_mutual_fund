@@ -1,0 +1,30 @@
+[2025-10-17T09:46:07.455Z]
+{
+  "msg": "{\"netBkPayDt\":{\"gorn\":\"25026LN1GM000015 \",\"payRefNo\":\"YUTI2636609209\",\"payRemarks\":\"Payment Success\",\"payStatus\":\"success\"}}"
+}
+
+[2025-10-17T09:46:50.552Z]
+{
+  "msg": "{\"netBkPayDt\":{\"gorn\":\"25026LN1GM000015 \",\"payRefNo\":\"YUTI2636609209\",\"payRemarks\":\"Payment Success\",\"payStatus\":\"success\"}}"
+}
+
+[2025-10-17T09:47:37.021Z]
+{
+  "msg": "{\"netBkPayDt\":{\"gorn\":\"25026LN1GM000015 \",\"payRefNo\":\"YUTI2636609209\",\"payRemarks\":\"Payment Success\",\"payStatus\":\"success\"}}"
+}
+
+[2025-10-17T09:49:04.854Z]
+{
+  "msg": "{\"netBkPayDt\":{\"gorn\":\"25026LN1GM000015 \",\"payRefNo\":\"YUTI2636609209\",\"payRemarks\":\"Payment Success\",\"payStatus\":\"success\"}}"
+}
+
+[2025-10-17T09:51:22.612Z]
+{
+  "msg": "{\"netBkPayDt\":{\"gorn\":\"25026LN1GM000015 \",\"payRefNo\":\"YUTI2636609209\",\"payRemarks\":\"Payment Success\",\"payStatus\":\"success\"}}"
+}
+
+[2025-10-17T09:52:02.464Z]
+{
+  "msg": "{\"netBkPayDt\":{\"gorn\":\"25026LN1GM000015 \",\"payRefNo\":\"YUTI2636609209\",\"payRemarks\":\"Payment Success\",\"payStatus\":\"success\"}}"
+}
+

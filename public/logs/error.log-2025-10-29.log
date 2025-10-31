@@ -1,0 +1,12 @@
+{
+  message: '[10/29/2025, 2:15:55 PM]  {"type":"searchByFundName error :- ","error":{}}',
+  level: 'error'
+}
+{
+  message: '[10/29/2025, 2:23:17 PM]  {"type":"searchByFundName error :- ","error":{}}',
+  level: 'error'
+}
+{
+  message: `[10/29/2025, 7:11:16 PM]  {"type":"searchByAmcId error :- ","error":{"name":"SequelizeDatabaseError","parent":{"length":123,"name":"error","severity":"ERROR","code":"42P01","position":"35","file":"parse_relation.c","line":"1449","routine":"parserOpenTable","sql":"SELECT DISTINCT ON (ac_no) * FROM testing_mfu_bank_details WHERE can_id = 'UNDEFINED' ORDER BY ac_no;"},"original":{"length":123,"name":"error","severity":"ERROR","code":"42P01","position":"35","file":"parse_relation.c","line":"1449","routine":"parserOpenTable","sql":"SELECT DISTINCT ON (ac_no) * FROM testing_mfu_bank_details WHERE can_id = 'UNDEFINED' ORDER BY ac_no;"},"sql":"SELECT DISTINCT ON (ac_no) * FROM testing_mfu_bank_details WHERE can_id = 'UNDEFINED' ORDER BY ac_no;","parameters":{}}}`,
+  level: 'error'
+}
